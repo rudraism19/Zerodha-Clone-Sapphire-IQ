@@ -3,7 +3,7 @@
 A responsive stockbroker landing-page clone built with React.js and CSS as a frontend learning project.
 
 > **Project brief:** SapphireIQ Student Project Guide  
-> **Current stage:** Module 2 — Hero Section & Navigation
+> **Current stage:** All four modules implemented — deployment workflow added
 
 ## Overview
 
@@ -83,7 +83,7 @@ zerodha-clone-sapphire-iq/
 - Placeholder components for each page region.
 - `.gitignore` for dependencies, build output, and environment files.
 
-**Checkpoint:** Run `npm install` and `npm run dev`; confirm that the page loads and displays all four placeholder regions. The placeholders intentionally contain no Module 2–4 design implementation.
+**Checkpoint:** Run `npm install` and `npm run dev`; confirm that the page loads and displays all four placeholder regions. The initial placeholders were replaced as the subsequent modules were completed.
 
 ### Module 2 — Hero Section & Navigation
 
@@ -103,15 +103,34 @@ zerodha-clone-sapphire-iq/
 
 ### Module 3 — Feature & Content Sections
 
-- Build reusable feature and statistics components.
-- Populate sections with realistic stockbroker-site content.
-- Arrange content in a responsive grid and render repeated items from data.
+**PRD objectives**
+- Build reusable section components for features and stats.
+- Populate them with realistic stockbroker-site content.
+- Arrange content in a responsive grid.
+
+**Implemented**
+- Reusable `SectionHeading` and `ProductCard` components.
+- Product cards and highlight cards rendered from JavaScript data arrays.
+- Statistics area, product ecosystem, platform highlights and CTA section.
+- Responsive CSS Grid layouts for desktop, tablet and mobile.
+
+**Checkpoint:** Product and highlight cards are generated from data arrays rather than repeated hardcoded markup.
 
 ### Module 4 — Footer, Polish & Deployment
 
+**PRD objectives**
 - Build a responsive footer with links and legal text.
-- Test mobile, tablet, and desktop layouts.
+- Test and fix layout issues across mobile, tablet and desktop widths.
 - Deploy the finished site.
+
+**Implemented**
+- Responsive multi-column footer with company, support and account links.
+- Educational-project disclaimer and trademark/financial-advice clarification.
+- Responsive breakpoints, keyboard focus styles and reduced-motion support.
+- Page metadata and social preview tags.
+- GitHub Actions workflow to build and deploy the Vite site to GitHub Pages.
+
+**Deployment activation:** In the repository, open **Settings → Pages**, set the build and deployment source to **GitHub Actions**, then push to `main` or run the workflow from the Actions tab. The workflow builds the site with the repository subpath and publishes the `dist` folder.
 
 ## Learning outcomes
 
@@ -126,8 +145,11 @@ zerodha-clone-sapphire-iq/
 - [ ] Module 1 local run/build verification.
 - [x] Module 2 implementation committed to GitHub.
 - [ ] Module 2 local responsive and sticky-navigation verification.
-- [ ] Module 3 — Feature & Content Sections.
-- [ ] Module 4 — Footer, Polish & Deployment.
+- [x] Module 3 — Feature & Content Sections implemented and committed.
+- [x] Module 4 — Footer, responsive polish and deployment workflow committed.
+- [ ] GitHub Pages source enabled in repository settings.
+- [ ] GitHub Actions deployment run and live URL verified.
+- [ ] Local production build and cross-device browser checks.
 
 ## Disclaimer
 
