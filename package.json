@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "lint": "npx --yes oxlint@1.89.0 .",
     "preview": "vite preview"
   },
   "dependencies": {
