@@ -1,156 +1,107 @@
-# Zerodha Clone
+# Zerodha Clone — SapphireIQ Internship
 
-A responsive stockbroker landing-page clone built with React.js and CSS as a frontend learning project.
-
-> **Project brief:** SapphireIQ Student Project Guide  
-> **Current stage:** All four modules implemented — deployment workflow added
+**Student:** Rudra Bhullar  
+**Domain:** Frontend  
+**Project type:** Educational landing-page recreation
 
 ## Overview
 
-The goal is to recreate the landing-page structure of the Zerodha website using React, reusable components, and responsive CSS. This is an educational frontend project only.
+A responsive React recreation of a stockbroker/investing-platform landing page. The project demonstrates component composition, responsive navigation, reusable content sections, CSS layout, accessibility basics and a GitHub Pages deployment workflow. It is a frontend demonstration only; it does not provide brokerage, trading, account or investment services.
 
-## Technology
+## Tech stack
 
-- **React 19** — component-based UI
-- **Vite 6** — development server and production build tooling
-- **CSS** — reset, base styles, and page styling
+- React 19
+- Vite 6
+- JavaScript (ES modules)
+- CSS
+- GitHub Actions and GitHub Pages workflow
 
-## Getting started
+## Features implemented
 
-### Prerequisites
-
-- Node.js 20.19+ or 22.12+
-- npm
-
-### Install dependencies
-
-```bash
-npm install
-```
-
-### Start the development server
-
-```bash
-npm run dev
-```
-
-Open the local URL printed by Vite in your terminal (usually `http://localhost:5173`).
-
-### Create a production build
-
-```bash
-npm run build
-```
-
-### Preview the production build
-
-```bash
-npm run preview
-```
+- Sticky navigation with responsive mobile menu and accessible expanded state
+- Hero section with responsive layout and custom HTML/SVG market dashboard illustration
+- Reusable product cards, statistics, platform highlights and call-to-action section
+- Responsive multi-column footer with legal/educational disclaimer
+- Keyboard focus styles and reduced-motion support
+- Page metadata and social preview metadata
 
 ## Project structure
 
 ```text
-zerodha-clone-sapphire-iq/
+.
+├── .github/workflows/deploy.yml
+├── .gitignore
 ├── index.html
 ├── package.json
-├── .gitignore
+├── README.md
 └── src/
-    ├── main.jsx
+    ├── components/
+    │   ├── Footer.jsx
+    │   ├── Hero.jsx
+    │   ├── Navbar.jsx
+    │   └── Sections.jsx
     ├── App.jsx
     ├── index.css
-    └── components/
-        ├── Navbar.jsx
-        ├── Hero.jsx
-        ├── Sections.jsx
-        └── Footer.jsx
+    └── main.jsx
 ```
 
-## Module roadmap
+## Getting started
 
-### Module 1 — Project Setup & Layout Foundations
+Prerequisites: Node.js 20.19+ or 22.12+, and npm.
 
-**PRD objectives**
-- Initialize the React project and folder structure.
-- Set up a CSS reset/base stylesheet for consistent rendering.
-- Break the page into a component hierarchy: Navbar, Hero, Sections, Footer.
+```bash
+git clone https://github.com/rudraism19/Zerodha-Clone-Sapphire-IQ.git
+cd Zerodha-Clone-Sapphire-IQ
+npm install
+npm run dev
+```
 
-**Implemented**
-- Vite + React project scaffold and npm scripts.
-- HTML entry point and React mounting file.
-- CSS reset and base stylesheet.
-- Root `App` component composing Navbar, Hero, Sections, and Footer.
-- Placeholder components for each page region.
-- `.gitignore` for dependencies, build output, and environment files.
+Vite prints the local development URL in the terminal.
 
-**Checkpoint:** Run `npm install` and `npm run dev`; confirm that the page loads and displays all four placeholder regions. The initial placeholders were replaced as the subsequent modules were completed.
+## Build, lint and preview
 
-### Module 2 — Hero Section & Navigation
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-**PRD objectives**
-- Build a responsive navigation bar with logo and links.
-- Build the hero section with heading, subtext, and call-to-action buttons.
-- Make the navigation sticky on scroll.
+## Module breakdown
 
-**Implemented**
-- Sticky header with Zerodha-style wordmark, navigation links, and sign-in/sign-up actions.
-- Responsive mobile navigation with an accessible toggle and close-on-link behavior.
-- Hero copy using the current official homepage headline and supporting description.
-- Primary sign-up call to action.
-- Responsive CSS layout and a custom dashboard/chart illustration built with HTML and SVG.
+1. **Setup and layout foundations:** Vite/React entry point, base CSS reset and Navbar/Hero/Sections/Footer component hierarchy.
+2. **Hero and navigation:** sticky header, responsive mobile navigation, hero copy, call to action and SVG dashboard illustration.
+3. **Feature and content sections:** reusable section headings, product cards, statistics, platform highlights and responsive grids.
+4. **Footer, polish and deployment:** responsive footer, disclaimer, metadata, focus/reduced-motion styles and GitHub Pages workflow.
 
-**Checkpoint:** Verify the navigation remains visible while scrolling, the mobile menu opens/closes, and the hero adapts to desktop and mobile widths.
+## Environment variables
 
-### Module 3 — Feature & Content Sections
+No environment variables are currently required.
 
-**PRD objectives**
-- Build reusable section components for features and stats.
-- Populate them with realistic stockbroker-site content.
-- Arrange content in a responsive grid.
+## API reference
 
-**Implemented**
-- Reusable `SectionHeading` and `ProductCard` components.
-- Product cards and highlight cards rendered from JavaScript data arrays.
-- Statistics area, product ecosystem, platform highlights and CTA section.
-- Responsive CSS Grid layouts for desktop, tablet and mobile.
+Not applicable. This is a static frontend project and does not expose or consume a project API.
 
-**Checkpoint:** Product and highlight cards are generated from data arrays rather than repeated hardcoded markup.
+## Tests and quality checks
 
-### Module 4 — Footer, Polish & Deployment
+No automated unit or browser tests are currently included. Run the lint and production build commands above before submission. Responsive visual checks at 375px, 768px and desktop widths, plus keyboard navigation, still need to be completed and recorded.
 
-**PRD objectives**
-- Build a responsive footer with links and legal text.
-- Test and fix layout issues across mobile, tablet and desktop widths.
-- Deploy the finished site.
+## Deployment
 
-**Implemented**
-- Responsive multi-column footer with company, support and account links.
-- Educational-project disclaimer and trademark/financial-advice clarification.
-- Responsive breakpoints, keyboard focus styles and reduced-motion support.
-- Page metadata and social preview tags.
-- GitHub Actions workflow to build and deploy the Vite site to GitHub Pages.
+The repository includes `.github/workflows/deploy.yml`, which builds and deploys to GitHub Pages. Enable **Settings → Pages → Build and deployment → GitHub Actions**, then inspect the Actions run.
 
-**Deployment activation:** In the repository, open **Settings → Pages**, set the build and deployment source to **GitHub Actions**, then push to `main` or run the workflow from the Actions tab. The workflow builds the site with the repository subpath and publishes the `dist` folder.
+**Live URL:** Not verified. Add the actual GitHub Pages URL here after a successful deployment; do not submit an untested URL.
 
-## Learning outcomes
+## Screenshots
 
-- Plan a component tree from a visual design.
-- Build reusable React components.
-- Establish a consistent CSS baseline.
-- Develop and build a React application with Vite.
+Screenshots are not currently stored in this repository. Capture the running application at mobile, tablet and desktop widths and add the images to a `screenshots/` folder before final submission.
 
-## Project status
+## Known limitations
 
-- [x] Module 1 scaffold and component placeholders added.
-- [ ] Module 1 local run/build verification.
-- [x] Module 2 implementation committed to GitHub.
-- [ ] Module 2 local responsive and sticky-navigation verification.
-- [x] Module 3 — Feature & Content Sections implemented and committed.
-- [x] Module 4 — Footer, responsive polish and deployment workflow committed.
-- [ ] GitHub Pages source enabled in repository settings.
-- [ ] GitHub Actions deployment run and live URL verified.
-- [ ] Local production build and cross-device browser checks.
+- Sign-in, sign-up, product and support links are visual/navigation examples; there is no authentication or brokerage backend.
+- The project is not affiliated with or endorsed by Zerodha.
+- GitHub Pages configuration and the deployed live URL must be verified by the repository owner.
+- No automated test suite is included.
 
-## Disclaimer
+## License and attribution
 
-This is an educational frontend recreation project. It is not affiliated with, endorsed by, or connected to Zerodha. It does not provide brokerage, trading, investment, or financial services. Brand names and references belong to their respective owners.
+This is an educational student project. Zerodha names and trademarks belong to their respective owners. No financial or investment advice is provided.
